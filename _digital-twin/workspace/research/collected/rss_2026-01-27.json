@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "date": "2026-01-27",
+    "collector": "agent:main:subagent:rss-collection",
+    "task": "Daily RSS Collection for Winson"
+  },
+  "feeds": [
+    {
+      "source": "Simon Willison's Weblog",
+      "feedUrl": "https://simonwillison.net/atom/entries/",
+      "items": [
+        {
+          "title": "ChatGPT Containers can now run bash, pip/npm install packages, and download files",
+          "link": "https://simonwillison.net/2026/Jan/26/chatgpt-containers/",
+          "published": "2026-01-26T19:19:31+00:00",
+          "summary": "ChatGPT's container environment has received a massive upgrade. It can now directly run Bash commands, execute code in Node.js (and other languages like Ruby, Go, C++), and install packages via pip and npm through a proxy. It also supports downloading files from the web into the container."
+        },
+        {
+          "title": "Wilson Lin on FastRender: a browser built by thousands of parallel agents",
+          "link": "https://simonwillison.net/2026/Jan/23/fastrender/",
+          "published": "2026-01-23T21:26:10+00:00",
+          "summary": "Deep dive into Cursor's research project 'FastRender', a browser engine built from scratch by a swarm of ~2,000 autonomous coding agents running in parallel. Discusses the harness infrastructure, feedback loops via specs and visual rendering, and the implications for scaling AI coding."
+        }
+      ]
+    },
+    {
+      "source": "Hacker News",
+      "feedUrl": "https://news.ycombinator.com/rss",
+      "items": [
+        {
+          "title": "Kimi Released Kimi K2.5, Open-Source Visual SOTA-Agentic Model",
+          "link": "https://www.kimi.com/blog/kimi-k2-5.html",
+          "published": "Tue, 27 Jan 2026 05:42:27 +0000",
+          "summary": "Kimi (Moonshot AI) releases K2.5, a new open-source visual model with strong agentic capabilities, claiming state-of-the-art performance."
+        },
+        {
+          "title": "Porting 100k lines from TypeScript to Rust using Claude Code in a month",
+          "link": "https://blog.vjeux.com/2026/analysis/porting-100k-lines-from-typescript-to-rust-using-claude-code-in-a-month.html",
+          "published": "Mon, 26 Jan 2026 13:58:27 +0000",
+          "summary": "Case study on using Claude Code to rewrite a substantial codebase (100k LOC) from TypeScript to Rust in just one month, highlighting the acceleration provided by AI coding tools."
+        },
+        {
+          "title": "The Adolescence of Technology",
+          "link": "https://www.darioamodei.com/essay/the-adolescence-of-technology",
+          "published": "Mon, 26 Jan 2026 17:07:24 +0000",
+          "summary": "New essay by Dario Amodei (Anthropic CEO) discussing the current transitional phase of AI technology and its societal maturity."
+        },
+        {
+          "title": "RIP Low-Code 2014-2025",
+          "link": "https://www.zackliscio.com/posts/rip-low-code-2014-2025/",
+          "published": "Mon, 26 Jan 2026 16:11:28 +0000",
+          "summary": "Opinion piece arguing that the 'Low-Code' era is ending, likely superseded by AI-generated code which offers more flexibility than visual low-code constraints."
+        },
+        {
+          "title": "I let ChatGPT analyze a decade of my Apple Watch data, then I called my doctor",
+          "link": "https://www.msn.com/en-us/news/technology/i-let-chatgpt-analyze-a-decade-of-my-apple-watch-data-then-i-called-my-doctor/ar-AA1UZxip",
+          "published": "Mon, 26 Jan 2026 22:29:54 +0000",
+          "summary": "Personal account of using AI to analyze long-term health data from wearables, identifying patterns that led to a medical consultation. Relevant to the 'Health' and 'Quantified Self' focus."
+        }
+      ]
+    }
+  ]
+}

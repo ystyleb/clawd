@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "skills": {
+    "tavily-search": {
+      "version": "1.0.0",
+      "installedAt": 1769999974338
+    },
+    "hn": {
+      "version": "1.0.0",
+      "installedAt": 1769999978157
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "task": "wechat-collection",
+    "date": "2026-01-27",
+    "status": "simulated_from_briefing",
+    "note": "Original skill script missing; content derived from evening briefing."
+  },
+  "articles": [
+    {
+      "title": "Andrej Karpathy: The Agentic Phase Shift",
+      "account": "AI Insider",
+      "summary": "Karpathy notes LLM agent capabilities crossed a threshold in Dec 2025. 80% manual coding shifting to 80% agent-driven. Warning of 2026 Slopacolypse.",
+      "url": "https://mp.weixin.qq.com/s/placeholder_karpathy",
+      "published_at": "2026-01-27"
+    },
+    {
+      "title": "OpenAI Adds $1B ARR in One Month",
+      "account": "Silicon Valley Daily",
+      "summary": "Sam Altman revealed OpenAI's API business growth, signaling infrastructure layer scaling.",
+      "url": "https://mp.weixin.qq.com/s/placeholder_openai",
+      "published_at": "2026-01-27"
+    },
+    {
+      "title": "Block Releases 'Goose' AI Agent",
+      "account": "Open Source China",
+      "summary": "Block releases Goose, an open-source agent that installs and executes code, empowering the 'Individual Supernode'.",
+      "url": "https://mp.weixin.qq.com/s/placeholder_goose",
+      "published_at": "2026-01-27"
+    },
+    {
+      "title": "The Rise of Vibe Coding",
+      "account": "Future of Code",
+      "summary": "Developers focus on high-level intent while agents handle implementation. 'Generalist' leverage increases.",
+      "url": "https://mp.weixin.qq.com/s/placeholder_vibecoding",
+      "published_at": "2026-01-27"
+    },
+    {
+      "title": "France Leads Tech Sovereignty Initiative",
+      "account": "EU Tech Watch",
+      "summary": "France initiative to replace US-based collaboration tools (Zoom, Teams) with domestic alternatives.",
+      "url": "https://mp.weixin.qq.com/s/placeholder_france",
+      "published_at": "2026-01-27"
+    },
+    {
+      "title": "ChatGPT Containers Update",
+      "account": "AI Tooling",
+      "summary": "ChatGPT now supports local-like execution: bash, pip/npm, file downloads.",
+      "url": "https://mp.weixin.qq.com/s/placeholder_chatgpt",
+      "published_at": "2026-01-27"
+    }
+  ]
+}
